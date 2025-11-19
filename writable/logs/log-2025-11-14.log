@@ -1,0 +1,518 @@
+DEBUG - 2025-11-14 22:08:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:16:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:16:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:17:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:17:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:17:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:17:18 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+DEBUG - 2025-11-14 22:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:25:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:25:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:25:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:25:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:29:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:29:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:29:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:29:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:36:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+WARNING - 2025-11-14 22:38:13 --> [DEPRECATED] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in APPPATH\Views\solicitudes\index.php on line 52.
+ 1 APPPATH\Views\solicitudes\index.php(52): number_format(null, 2)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\app\\Views\\solicitudes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('solicitudes/index', [], true)
+ 5 APPPATH\Controllers\Solicitudes.php(27): view('solicitudes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Solicitudes->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Solicitudes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\reyes\\OneDrive\\Escritorio\\Salones\\codeigniter4-framework-68d1a58\\public\\index.php')
+DEBUG - 2025-11-14 22:38:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 22:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:27:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:35:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:35:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:35:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:35:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:39:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:47:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:52:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-14 23:59:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
